@@ -1,0 +1,1 @@
+# diplom-vasyankina-qa-guru
